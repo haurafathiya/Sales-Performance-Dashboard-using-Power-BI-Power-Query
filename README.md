@@ -1,8 +1,8 @@
-# 📊 Interactive Sales Dashboard using Power BI
+# 📊 Global Sales Dashboard
 
 ## Project Overview
 
-This project demonstrates an end-to-end business intelligence workflow using Microsoft Power BI and Power Query Editor. The objective was to transform raw sales data into an interactive dashboard that helps users monitor business performance and identify sales trends.
+An interactive Power BI dashboard designed to analyze global sales performance across regions, cities, product categories, and yearly trends using Power BI and Power Query Editor.
 
 ---
 
